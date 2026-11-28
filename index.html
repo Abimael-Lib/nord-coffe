@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubrí NÓRD Coffee: cafés de especialidad con sabores únicos de vainilla, caramelo, chocolate y avellana. Encontrá tu favorito y disfrutá cada sorbo.">
+    <link rel="stylesheet" href="style.css">
+    <title>NÓRD Coffee</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#entradas">Entradas</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>NÓRD Coffee</h1>
+        <section id="hero">
+            <h2>Sabor suave</h2>
+            <figure>
+                <img src="nord-coffee.jpg" alt="cafés saborizados con envio a domicilio">
+                <figcaption>
+                    Nord Coffee
+                </figcaption>
+            </figure>
+            <a href="#entradas">Entradas</a>
+        </section>
+
+        <section id="sobre">
+            <h2>¿Qué tenés que saber sobre nuestro café?</h2>
+            <div id="sobre-container">
+                <article>
+                    <h3>¿Qué ingredientes utilizamos en nuestros cafés?</h3>
+                    <p>Utilizamos café de especialidad, ingredientes seleccionados y extractos naturales para conseguir sabores únicos y equilibrados.</p>
+                </article>
+                <article>
+                    <h3>¿Nuestros cafés contienen azúcar?</h3>
+                    <p>Contamos con variedades con y sin azúcar agregada, para que puedas elegir según tus preferencias.</p>
+                </article>
+                <article>
+                    <h3>¿Cómo se deben conservar nuestros cafés?</h3>
+                    <p>Nuestros cafés deben mantenerse refrigerados entre 2 °C y 5 °C para conservar su frescura y sabor. Una vez abiertos, recomendamos consumirlos dentro de las 48 horas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="agenda">
+            <h2>Horarios</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                        <th>Viernes</th>
+                        <th>Sábado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>De <time datetime="2026-12-07T08:00">8:00</time> a  <time datetime="2026-12-07T20:00">20:00</time></td>
+                        <td>De <time datetime="2026-12-08T08:00">8:00</time> a  <time datetime="2026-12-08T20:00">20:00</time></td>
+                        <td>De <time datetime="2026-12-09T08:00">8:00</time> a  <time datetime="2026-12-09T20:00">20:00</time></td>
+                        <td>De <time datetime="2026-12-10T08:00">8:00</time> a  <time datetime="2026-12-10T20:00">20:00</time></td>
+                        <td>De <time datetime="2026-12-11T08:00">8:00</time> a  <time datetime="2026-12-11T20:00">20:00</time></td>
+                        <td>De <time datetime="2026-12-12T08:00">8:00</time> a  <time datetime="2026-12-12T20:00">20:00</time></td>
+                    </tr>
+                </tbody>
+            </table>
+            <details>
+                <summary>FAQ</summary>
+                <p>¿Que sabores tienen?</p>
+                <p>Tenemos Vainilla, Caramelo, Chocolate y Avellana</p>
+                
+                <p>¿Dónde puedo comprarlo?</p>
+                <p>Puerto de La Paz, Entre Rios, Argentina</p>
+                
+                <p>¿Realizan envíos a domicilio?</p>
+                <p>Sí, realizamos envíos dentro de las zonas cercanas a nuestras sucursales.</p>
+            </details>
+        </section>
+
+        <section id="entradas">
+            <h2>Comprar un café</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre: </label>
+                <input type="text" name="nombre" id="nombre" minlength="7" maxlength="30" autocomplete="given-name" required>
+
+                <label for="email">Email: </label>
+                <input type="email" name="email" id="email" minlength="7" maxlength="30" autocomplete="email" required>
+
+                <label for="telefono">Teléfono: </label>
+                <input type="tel" name="telefono" id="telefono" minlength="9" maxlength="13" autocomplete="tel" required>
+
+                <label for="producto">Producto: </label>
+                <select name="producto" id="producto" required>
+                    <option value="">Elija un producto</option>
+                    <optgroup label="Sabores tradicionales">
+                        <option value="vainilla">Vainilla</option>
+                        <option value="caramelo">Caramelo</option>
+                        <option value="chocolate">Chocolate</option>
+                        <option value="avellana">Avellana</option>
+                    </optgroup>
+                    <optgroup label="Sabores sin azúcar">
+                        <option value="vainilla-sin-azucar">Vainilla sin azúcar</option>
+                        <option value="caramelo-sin-azucar">Caramelo sin azúcar</option>
+                        <option value="chocolate-sin-azucar">Chocolate sin azúcar</option>
+                        <option value="avellana-sin-azucar">Avellana sin azúcar</option>
+                    </optgroup>
+                </select>
+
+                <label for="fecha">Fecha: </label>
+                <input type="datetime-local" name="fecha" id="fecha" min="2026-11-28T08:00" max="2027-11-28T08:00" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+
+        <section id="ubicacion">
+            <h2>Ubicación</h2>
+            <address>
+                <p>Dirección: Puerto La Paz, Entre Ríos, Argentina</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3429.4662987848583!2d-59.64219922422338!3d-30.733400874584262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b34d912030b1eb%3A0x9381c68e7d2c0f0e!2sPuerto%20La%20Paz!5e0!3m2!1ses!2sar!4v1795785346893!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>   
+            </address>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <ul>
+            <li>&copy; Carlos Abimael Gonzalez</li>
+            <li>2026</li>
+            <li>La Paz, Entre Ríos, Argentina</li>
+        </ul>
+    </footer>
+</body>
+</html>
